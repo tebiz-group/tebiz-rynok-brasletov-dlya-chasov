@@ -1,0 +1,29 @@
+{
+  "publisher": "Tebiz Group",
+  "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
+  "repo": "tebiz-rynok-brasletov-dlya-chasov",
+  "slug": "tebiz-rynok-brasletov-dlya-chasov",
+  "hub": "Часов",
+  "title": "Анализ рынка браслетов для часов в России",
+  "url": "https://tebiz.ru/mi/rynok-brasletov-dlya-chasov-v-rossii",
+  "description": "",
+  "version": "2027.1",
+  "generated_at": "2027-01-01T17:34:11+00:00",
+  "market": {
+    "growth_tag": "Растущий",
+    "import_trend": true,
+    "forecast_tag": "Умеренно позитивный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": []
+  }
+}
